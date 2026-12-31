@@ -1,0 +1,5 @@
+experiment,event_id,context,prior_events,score,threshold,ratio,prediction,label
+actual identical-profile pair,S00075,Actual prefix 74,74,10.127698879729392,12.266870678284063,0.8256138949649459,0,1.0
+actual identical-profile pair,S02614,Actual prefix 2613,2613,2.4148158588254,11.545794641466134,0.20915111811816847,0,0.0
+counterfactual same-vector replay,S02402,Early prefix 400,400,14.316527725906727,11.918813226433363,1.2011705741101597,1,
+counterfactual same-vector replay,S02402,Late prefix 2400,2400,4.851151515360687,12.38314213128939,0.3917544887983582,0,

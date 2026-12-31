@@ -1,0 +1,13 @@
+{
+  "dataset_id": "592f55414d049101d36a611685349549b0716769376c9b6332f25682335ab951",
+  "files": {
+    "test_features.csv": "3fc66a183ca28d396568f1c24102b4c78b126f4a626307e1eec0ffdd6c032187",
+    "test_labels.csv": "98db305c0633ce2c8d5168e5d76b003a7663f8499a91fa04b852ed89d6301565",
+    "train_features.csv": "d608656e9df65c6302b4d3e43c49f0e34df08abb4123c56ed653ed83c62398e5",
+    "train_labels.csv": "acce5b32a396bcb0bdd2955b11e3ae41ef41276918262a3e73c76b49cc536152"
+  },
+  "positives_train": 188,
+  "seed_hex": "ca757e2495ecfb002ff33bc4cff316b4",
+  "size_train": 2000,
+  "version": "nowruz-cardholder-v2"
+}

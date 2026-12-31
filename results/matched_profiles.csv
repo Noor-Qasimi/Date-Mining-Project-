@@ -1,0 +1,11 @@
+model,event_id,event_time_sh,label,prediction
+Logistic Regression,S00075,1404-12-01 19:04:32,1,0
+Logistic Regression,S02614,1404-12-29 01:34:24,0,0
+Decision Tree,S00075,1404-12-01 19:04:32,1,1
+Decision Tree,S02614,1404-12-29 01:34:24,0,1
+Random Forest,S00075,1404-12-01 19:04:32,1,1
+Random Forest,S02614,1404-12-29 01:34:24,0,1
+RBF Network,S00075,1404-12-01 19:04:32,1,1
+RBF Network,S02614,1404-12-29 01:34:24,0,1
+Dynamic,S00075,1404-12-01 19:04:32,1,0
+Dynamic,S02614,1404-12-29 01:34:24,0,0

@@ -1,0 +1,5 @@
+model,tn,fp,fn,tp
+Logistic Regression,180,1,10,9
+Decision Tree,177,4,1,18
+Random Forest,176,5,0,19
+RBF Network,178,3,0,19

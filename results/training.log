@@ -1,0 +1,4 @@
+{'model': 'Logistic Regression', 'cv_f1': np.float64(0.48573174724435225), 'parameters': {'clf__C': 10, 'clf__class_weight': None}}
+{'model': 'Decision Tree', 'cv_f1': np.float64(0.8657775047515222), 'parameters': {'clf__class_weight': None, 'clf__max_depth': 8, 'clf__min_samples_leaf': 5}}
+{'model': 'Random Forest', 'cv_f1': np.float64(0.9590701754385964), 'parameters': {'clf__class_weight': None, 'clf__max_depth': 10, 'clf__min_samples_leaf': 2}}
+{'model': 'RBF Network', 'cv_f1': np.float64(0.9662214924759894), 'parameters': {'clf__C': 10, 'clf__class_weight': None, 'rbf__n_centers': 24, 'rbf__width': 0.4}}

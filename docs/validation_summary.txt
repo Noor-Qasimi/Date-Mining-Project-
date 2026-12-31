@@ -1,0 +1,27 @@
+FINAL REVISION VALIDATION — Student 40231435
+
+Source: studentID_DM_Project (2).zip (the supplied submission).
+The original standalone project.pdf and the archived assignment match byte-for-byte.
+
+Preservation checks against the source ZIP:
+- 51 CSV files: byte-for-byte unchanged.
+- 23 JSON files (including the 20 simulator test/stream files): byte-for-byte unchanged.
+- 4 static trained.joblib pipelines: byte-for-byte unchanged.
+- All 6 original instructor simulator scripts, all 5 model.py files,
+  shared feature schema, training script, runner and verifier: unchanged.
+- The original audit JSON was relocated intact to docs/Content-Audit.json.
+
+Executed in the revision:
+phase1_analysis.py, evaluate_models.py, stage2_analysis.py,
+stage34_analysis.py, stage5_analysis.py, verify_project.py, make_report.py.
+All exited successfully. Evaluation checked 10 model/split pairs; the verifier
+confirmed saved pipelines, all causal dynamic predictions, manifest and context
+sensitivity. The official model settings and predictions were not retrained or
+replaced in this presentation-only revision.
+
+30 figures were verified; both report.pdf and report.docx include figures
+numbered 1–30, descriptive titles and explanatory captions. Both formats
+rendered successfully to 32 pages. The student ID is present in both.
+
+For the instructor's own-execution requirement, run the full workflow on your
+own machine and include its actual generated dataset and simulator outputs.

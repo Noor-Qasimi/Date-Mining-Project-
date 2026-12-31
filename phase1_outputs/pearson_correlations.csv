@@ -1,0 +1,5 @@
+feature_x,feature_y,pearson_r
+purchase_count_24h,distinct_merchants_24h,0.7768640243325335
+purchase_count_24h,mean_gap_minutes,-0.753856643469625
+mean_purchase_irr,largest_purchase_irr,0.9293126160633003
+mean_purchase_irr,purchase_span_minutes,0.03670145659042427

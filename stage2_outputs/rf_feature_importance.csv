@@ -1,0 +1,11 @@
+rank,feature,mdi_importance
+1,purchase_span_minutes,0.25617964384984787
+2,mean_purchase_irr,0.17531364248151768
+3,total_spend_irr,0.13682145400645265
+4,mean_gap_minutes,0.09584369666722024
+5,longest_gap_minutes,0.07577673562420523
+6,purchase_count_24h,0.07538683192871538
+7,largest_purchase_irr,0.06527655747382821
+8,shortest_gap_minutes,0.05723046700113233
+9,smallest_purchase_irr,0.037961900144063525
+10,distinct_merchants_24h,0.02420907082301687

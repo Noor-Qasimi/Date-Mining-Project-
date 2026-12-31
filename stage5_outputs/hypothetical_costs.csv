@@ -1,0 +1,31 @@
+fn_to_fp_cost,model,fp,fn,total_cost
+1,Logistic Regression,163,155,318
+1,Decision Tree,443,28,471
+1,Random Forest,631,20,651
+1,RBF Network,558,25,583
+1,Dynamic,27,22,49
+5,Logistic Regression,163,155,938
+5,Decision Tree,443,28,583
+5,Random Forest,631,20,731
+5,RBF Network,558,25,683
+5,Dynamic,27,22,137
+10,Logistic Regression,163,155,1713
+10,Decision Tree,443,28,723
+10,Random Forest,631,20,831
+10,RBF Network,558,25,808
+10,Dynamic,27,22,247
+50,Logistic Regression,163,155,7913
+50,Decision Tree,443,28,1843
+50,Random Forest,631,20,1631
+50,RBF Network,558,25,1808
+50,Dynamic,27,22,1127
+100,Logistic Regression,163,155,15663
+100,Decision Tree,443,28,3243
+100,Random Forest,631,20,2631
+100,RBF Network,558,25,3058
+100,Dynamic,27,22,2227
+500,Logistic Regression,163,155,77663
+500,Decision Tree,443,28,14443
+500,Random Forest,631,20,10631
+500,RBF Network,558,25,13058
+500,Dynamic,27,22,11027

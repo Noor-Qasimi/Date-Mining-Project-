@@ -1,0 +1,4 @@
+feature,range_overlap_min,range_overlap_max,histogram_overlap_coefficient,shared_bin_count
+purchase_count_24h,5.0,10.0,0.45622563524493914,9
+mean_purchase_irr,1825425.14,3236492.4,0.4283265229439669,46
+mean_gap_minutes,38.85,128.81,0.4663472828894838,82

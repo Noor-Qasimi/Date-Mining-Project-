@@ -1,0 +1,8 @@
+{
+  "sample_event_id": "S02402",
+  "early_history_events": 400,
+  "late_history_events": 2400,
+  "prediction_early": 1,
+  "prediction_late": 0,
+  "note": "Counterfactual replay, not an actual chronological prediction; no labels consulted."
+}

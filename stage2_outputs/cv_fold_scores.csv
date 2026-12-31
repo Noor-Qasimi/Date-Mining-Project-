@@ -1,0 +1,21 @@
+model,fold,fraud_f1
+Logistic Regression,1,0.5
+Logistic Regression,2,0.509090909090909
+Logistic Regression,3,0.4705882352941176
+Logistic Regression,4,0.4489795918367347
+Logistic Regression,5,0.5
+Decision Tree,1,0.868421052631579
+Decision Tree,2,0.8311688311688312
+Decision Tree,3,0.8947368421052632
+Decision Tree,4,0.8484848484848485
+Decision Tree,5,0.8860759493670886
+Random Forest,1,0.95
+Random Forest,2,0.925
+Random Forest,3,0.9866666666666668
+Random Forest,4,0.9736842105263158
+Random Forest,5,0.96
+RBF Network,1,0.9620253164556962
+RBF Network,2,0.9743589743589745
+RBF Network,3,0.9736842105263158
+RBF Network,4,0.961038961038961
+RBF Network,5,0.96
